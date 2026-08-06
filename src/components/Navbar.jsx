@@ -17,7 +17,7 @@ export default function Navbar() {
         <Link to="/translator" className="hover:text-purple-300 transition">Translator</Link>
 
         {/* FIXED PATH */}
-        <Link to="/tools/generator" className="hover:text-purple-300 transition">Random Generator</Link>
+        <Link to="/tools/generator" className="hover:text-purple-300 transition">Password Random Generator</Link>
       </div>
     </nav>
   );

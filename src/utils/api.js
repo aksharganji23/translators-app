@@ -1,3 +1,4 @@
+import.meta.env.VITE_RAPIDAPI_KEY
 export async function translateTextAPI(text, targetLang) {
   const url = "https://google-translator9.p.rapidapi.com/v2";
 
